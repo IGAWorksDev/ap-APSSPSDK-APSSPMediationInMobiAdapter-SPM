@@ -37,7 +37,7 @@
 
 InMobiSDK `11.5.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -46,7 +46,7 @@ APSSPSDK `3.4.0` 이상
 
 InMobiSDK `11.4.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -55,7 +55,7 @@ APSSPSDK `3.4.0` 이상
 
 InMobiSDK `11.4.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -64,7 +64,7 @@ APSSPSDK `3.4.0` 이상
 
 InMobiSDK `11.3.0` 대응 · SPM 개별 배포 시작
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -72,7 +72,7 @@ APSSPSDK `3.4.0` 이상
 
 InMobiSDK `11.5.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -89,7 +89,7 @@ APSSPSDK `3.4.0` 이상
 
 InMobiSDK `11.4.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -114,7 +114,7 @@ APSSPSDK `3.4.0` 이상
 
 InMobiSDK `11.4.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -139,7 +139,7 @@ APSSPSDK `3.4.0` 이상
 
 InMobiSDK `11.3.0` 대응 · SPM 개별 배포 시작
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
